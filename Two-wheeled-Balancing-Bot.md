@@ -1,4 +1,4 @@
-# Stakeholders according to applications:-
+**# 1. Stakeholders according to applications:-**
 ### 1.Students(1 to 6 ASRS)
 ### 2.Faculty
 ### 3.Lab assistant
@@ -20,10 +20,7 @@
 ### 19. Libraries(librarian, students)
 ### 20. Following the customer(airport, railways,malls)
 
-#  Requirements needed:-
-
-
-
+**#  Requirements needed:-**
 
 ### 1. Movement in the linear, vertical and rotational axes
 ### 2. It should have a higher load capacity
@@ -127,7 +124,7 @@
 ### 100. Charge strategically
 ### 101. Work independently(self-reliant)
 
-# Technical Requirements:
+**# Technical Requirements:**
 
 ### 1. It should be able to handle a box of said size ( lxbxh= )
 ### 2. It should have a payload of 1kg
@@ -167,7 +164,7 @@
 ### 36. When idle, automatically switch in Power saving mode
 ### 37. Should employ user-specific access
 
-# Implementation Requirements:
+**# Implementation Requirements:**
 
 ### 1. It should be able to handle a box of said size ( lxbxh= )
 ### 2. It should have a payload of 1kg
