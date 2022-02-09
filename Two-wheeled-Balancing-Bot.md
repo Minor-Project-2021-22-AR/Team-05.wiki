@@ -167,3 +167,27 @@
 ### 36. When idle, automatically switch in Power saving mode
 ### 37. Should employ user-specific access
 
+# Implementation Requirements:
+
+### 1. It should be able to handle a box of said size ( lxbxh= )
+### 2. It should have a payload of 1kg
+### 3. It should move atleast 2 meters being stable
+### 4. Load should be stable while moving
+### 5. The battery should last for atleast 2 years
+### 6. Should indicate when battery charge is low
+### 7. Once charged, it should run continuosly for 60 mins
+### 8. It should be modular
+### 9. Should establish wireless communication with ASRS
+### 10. Docking should be precise (90%-100%)
+### 11. Loading and Unloading should be hassle-free
+### 12. The height of picking and placing of the load on the bot by the ASRS should be precise
+### 13. It should be able to avoid the objects in its path
+### 14. Should be smart enough to decide its path from point A to point B
+### 15. It should learn from its experience
+### 16. It should operate within a certain range of height
+### 17. It should provide a user interface
+### 18. It should understand its surroundings and avoid self-harm
+### 19. It should be able to display errors whenever the payload exceeds its limit
+### 20. It should have strategic task planning
+
+
