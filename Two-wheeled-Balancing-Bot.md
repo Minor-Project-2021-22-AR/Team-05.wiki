@@ -1,5 +1,6 @@
 # **1. Stakeholders according to applications:-**
 |S.No|Stakeholder|
+|---|---|
 |1.|Students(1 to 6 ASRS)|
 |2.| Faculty|
 |3.|Lab assistant|
