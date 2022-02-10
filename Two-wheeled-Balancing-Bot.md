@@ -47,7 +47,6 @@
  #  **Requirements needed:-**
 |S.No|Requirements|
 |---|---|
-
 | 1.| Movement in the linear, vertical and rotational axes|
 | 2.|It should have a higher load capacity|
 | 3.| It should be rugged|
