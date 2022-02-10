@@ -164,7 +164,6 @@
 ## Movement Requirements:
 |S. No| Requirements| 
 |---|---|
-
 | 1.| It should be able to move on all three axes|
 | 2.| It should be smart enough to move on the decided path from point A to point B|
 | 3.| When the charge is low, it should be capable of moving to the nearest charging point and docking itself|
