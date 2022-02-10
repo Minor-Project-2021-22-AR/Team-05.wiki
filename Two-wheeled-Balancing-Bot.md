@@ -45,6 +45,8 @@
 | 19.| Following the customer(airport, railways, malls)|
 
  #  **Requirements needed:-**
+|S.No|Requirements|
+|---|---|
 
 | 1.| Movement in the linear, vertical and rotational axes|
 | 2.|It should have a higher load capacity|
