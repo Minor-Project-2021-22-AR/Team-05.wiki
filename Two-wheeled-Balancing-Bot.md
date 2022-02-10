@@ -1,5 +1,5 @@
 # **1. Stakeholders according to applications:-**
-|S.No|Stakeholder|
+**|S.No|Stakeholders|**
 |---|---|
 | 1.|Students(1 to 6 ASRS)|
 | 2.| Faculty|
