@@ -22,7 +22,6 @@
 | 19.| Following the customer(airport, railways, malls)|
 
  #  **Requirements needed:-**
- #  **Requirements needed:-**
 |S.No|Requirements|
 |---|---|
 | 1.| Movement in the linear, vertical and rotational axes|
