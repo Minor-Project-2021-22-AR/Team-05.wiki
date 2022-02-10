@@ -151,65 +151,37 @@
 
 # **Technical Requirements:**
 
-### 1. It should be able to handle a box of said size ( lxbxh= )
-### 2. It should have a payload of 1kg
-### 3. It should move at least 2 meters being stable
-### 4. Load should be stable while moving
-### 5. The battery should last for at least 2 years
-### 6. Should indicate when the battery charge is low
-### 7. Once charged, it should run continuously for 60 mins
-### 8. It should be modular
-### 9. Docking should be precise (90%-100%)
-### 10. Loading and Unloading should be hassle-free
-### 11. Should establish communication with ASRS
-### 12. It should provide an interface for the user
-### 13. It should operate within a certain range of height
-### 14. It should understand its surroundings and what can cause its harm
-### 15. When the charge is low, it should be capable of reaching the nearest charging point
-### 16. It should be able to dock itself into the nearest charger
-### 17. It should be able to display error whenever the payload exceeds its limit
-### 18. Should be smart enough to decide its path from point A to point B
-### 19. It should be able to avoid the objects in its path
-### 20. Indication of the tasks, including the previous and present tasks
-### 21. Should have wireless communication systems with ASRS
-### 22. The height of picking and placing of the load on the bot by the ASRS should be precise
-### 23. Start and stop of the bot should be remote controlled 
-### 24. It should be able to log all the processes for monitoring
-### 25. It should be compact
-### 26. It should be able to determine inertial parameters of motion with load
-### 27. It should work under normal temperature range
-### 28. It should work in low lights
-### 29. It should learn from its experience
-### 30. It should be able to detect the defected packages
-### 31. The machine operation should be quick
-### 32. It should have strategic task planning
-### 33. Movement should be in all three axes
-### 34. It should not harm humans
-### 35. Balancing the weight irrespective of the center of mass of the load
-### 36. When idle, automatically switch in Power saving mode
-### 37. Should employ user-specific access
+## **Communication:**
+### 1. Establish wireless Communication with ASRS and any other systems
+### 2. Should provide User Interface
+### 3. Start/Stop, Statistical errors, Information, 
+### 4. Should run on a database providing information of the start time, stop time, average time taken to complete the tasks, incomplete tasks, display errors etc., communicating with the user
+### 5. Should employ user specific access
+### 6. Should be able to communicate the height of loading and unloading with the ASRS and the other systems
+### 7. Should be able to communicate with the ASRS with respect to the empty/full spaces in the rack
+Movement:
+It should be able to move on all three axes
+It should be smart enough to move on the decided path from point A to point B
+When the charge is low, it should be capable of moving to the nearest charging point and docking itself
+It should move carrying the load for at least 2 meters being stable (balancing irrespective of center of mass of the load)
+It should be able to move along the path with object avoidance
+It should have a travel speed of 5Kmph with or without load
 
-# **Implementation Requirements:**
-
-### 1. It should be able to handle a box of said size ( lxbxh= )
-### 2. It should have a payload of 1kg
-### 3. It should move atleast 2 meters being stable
-### 4. Load should be stable while moving
-### 5. The battery should last for atleast 2 years
-### 6. Should indicate when battery charge is low
-### 7. Once charged, it should run continuosly for 60 mins
-### 8. It should be modular
-### 9. Should establish wireless communication with ASRS
-### 10. Docking should be precise (90%-100%)
-### 11. Loading and Unloading should be hassle-free
-### 12. The height of picking and placing of the load on the bot by the ASRS should be precise
-### 13. It should be able to avoid the objects in its path
-### 14. Should be smart enough to decide its path from point A to point B
-### 15. It should learn from its experience
-### 16. It should operate within a certain range of height
-### 17. It should provide a user interface
-### 18. It should understand its surroundings and avoid self-harm
-### 19. It should be able to display errors whenever the payload exceeds its limit
-### 20. It should have strategic task planning
+Safety: 
+Should avoid self harm
+It should understand the surrounding and avoid dashing into them from a feet long distance
+It should be able to avoid the objects on its path and re-route
+If it is unable to avoid the objects on the path it should display error
+It should have a payload of 1kg
+It should be able to handle a box of said size (lxbxh)
+Docking should be precise (90-100%)
+Should not have exposed wirings or circuitry
+Physical Emergency kill switch
 
 
+Indication:
+It should display error when payload exceeds the limit
+Indication of the completed tasks, incomplete tasks
+In case the object on the path cannot be avoided, it should display error or alert the user
+It should indicate when the battery is low
+Should indicate if it is unable to access the ASRS and other systems
