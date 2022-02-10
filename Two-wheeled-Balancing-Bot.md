@@ -21,30 +21,30 @@
 | 18.| Libraries(librarian, students)|
 | 19.| Following the customer(airport, railways, malls)|
 
-### ### ### ### ### ### ### ### ### #  **Requirements needed:-**
+ #  **Requirements needed:-**
 
-### ### ### ### ### ### ### ### ### ### 1. Movement in the linear, vertical and rotational axes
-### ### ### ### ### ### ### ### ### ### 2. It should have a higher load capacity
-### ### ### ### ### ### ### ### ### ### 3. It should be rugged
-### ### ### ### ### ### ### ### ### ### 4. Detecting the damaged boxes
-### ### ### ### ### ### ### ### ### ### 5. It should have a good battery life
-### ### ### ### ### ### ### ### ### ### 6. Spend less time charging
-### ### ### ### ### ### ### ### ### ### 7. Swappable batteries
-### ### ### ### ### ### ### ### ### ### 8. It should have a display
-### ### ### ### ### ### ### ### ### ### 9. Consume less space/ Compact
-### ### ### ### ### ### ### ### ### ### 10. It should have a gripper attached to the arm
-### ### ### ### ### ### ### ### ### ### 11. Easy to interact/User friendly
-### ### ### ### ### ### ### ### ### ### 12. Easy to operate
-### ### ### ### ### ### ### ### ### ### 13. It should be economic to operate/Frugal
-### ### ### ### ### ### ### ### ### ### 14. Easy to repair
-### ### ### ### ### ### ### ### ### ### 15. Cost-effective
-### ### ### ### ### ### ### ### ### ### 16. Easy to assemble and disassemble
-### ### ### ### ### ### ### ### ### ### 17. Requires less human intervention
-### ### ### ### ### ### ### ### ### ### 18. Obstacle avoidance
-### ### ### ### ### ### ### ### ### ### 19. Shouldn't harm its surrounding
-### ### ### ### ### ### ### ### ### ### 20. Internals shouldn't be exposed (wiring, etc)
-### ### ### ### ### ### ### ### ### ### 21. Emergency stop button
-### ### ### ### ### ### ### ### ### ### 22. Low power consumption
+| 1.| Movement in the linear, vertical and rotational axes|
+| 2.|It should have a higher load capacity|
+| 3.| It should be rugged|
+| 4.| Detecting the damaged boxes|
+| 5.| It should have a good battery life
+| 6.| Spend less time charging
+| 7.| Swappable batteries
+| 8.| It should have a display
+| 9.| Consume less space/ Compact
+| 10.| It should have a gripper attached to the arm
+| 11.| Easy to interact/User friendly
+| 12.| Easy to operate
+| 13.| It should be economic to operate/Frugal
+| 14.| Easy to repair
+| 15.| Cost-effective
+| 16.| Easy to assemble and disassemble
+| 17.| Requires less human intervention
+| 18.| Obstacle avoidance
+| 19.| Shouldn't harm its surrounding
+| 20.| Internals shouldn't be exposed (wiring, etc)
+| 21.| Emergency stop button
+| 22.| Low power consumption
 ### ### ### ### ### ### ### ### ### ### 23. Self-diagnostic behavior
 ### ### ### ### ### ### ### ### ### ### 24. Aesthetically pleasing
 ### ### ### ### ### ### ### ### ### ### 25. Multiple path planning/Strategic planning
