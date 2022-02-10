@@ -3,7 +3,7 @@
 |Name|USN|
 |---|---|
 |Neeraj Hallikeri|01FE19BAR029| 
-|---|---|
+
 |Atharva Byali|01FE19BAR032|
 |---|---|
 |Prapti Kamate|01FE19BAR034|
