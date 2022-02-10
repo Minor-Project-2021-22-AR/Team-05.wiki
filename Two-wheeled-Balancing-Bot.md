@@ -88,42 +88,42 @@
 ### ### ### ### ### ### ### ### ### ### 63. Automatic Docking capability
 ### ### ### ### ### ### ### ### ### ### 64. Screening of functionalities once a while
 ### ### ### ### ### ### ### ### ### ### 65. In case of danger or threat, it should have a self-locking capacity
-### ### ### ### ### ### ### ### ### ### 66. In case of danger or at, it should be able to send an indication or message to the owner
-### ### ### ### ### ### ### ### ### ### 67. It should be customizable catering to the specific needs of the user
-### ### ### ### ### ### ### ### ### ### 68. Work within the motor capacity
-### ### ### ### ### ### ### ### ### ### 69. Easily swappable parts
-### ### ### ### ### ### ### ### ### ### 70. Inter robot communication
-### ### ### ### ### ### ### ### ### ### 71. Assisting in human tasks and distribution among the robots
-### ### ### ### ### ### ### ### ### ### 72. User Guide/Tutorial
-### ### ### ### ### ### ### ### ### ### 73. Robots should be adaptive
-### ### ### ### ### ### ### ### ### ### 74. Preprogrammed set of tasks for new users
-### ### ### ### ### ### ### ### ### ### 75. Adaptive to various tasks
-### ### ### ### ### ### ### ### ### ### 76. Cater to people with limited technical knowledge
-### ### ### ### ### ### ### ### ### ### 77. Strategic placements of packages(When supposed to work with many boxes etc)
-### ### ### ### ### ### ### ### ### ### 78. Should work under low light
-### ### ### ### ### ### ### ### ### ### 79. It should have lights.
-### ### ### ### ### ### ### ### ### ### 80. It should work both online and offline
-### ### ### ### ### ### ### ### ### ### 81. Accurate and consistent operation
-### ### ### ### ### ### ### ### ### ### 82. Greeting system to users around it
-### ### ### ### ### ### ### ### ### ### 83. It should boost the productivity of the business
-### ### ### ### ### ### ### ### ### ### 84. Speech recognition
-### ### ### ### ### ### ### ### ### ### 85. Surveillance
-### ### ### ### ### ### ### ### ### ### 86. Simple and efficient mechanism
-### ### ### ### ### ### ### ### ### ### 87. Efficient mechanical operation
-### ### ### ### ### ### ### ### ### ### 88. High reliability
-### ### ### ### ### ### ### ### ### ### 89. Ease of manufacturing
-### ### ### ### ### ### ### ### ### ### 90. Use of eco-friendly materials
-### ### ### ### ### ### ### ### ### ### 91. Ease of recycling
-### ### ### ### ### ### ### ### ### ### 92. Sensitive towards fragile materials
-### ### ### ### ### ### ### ### ### ### 93. Should represent human behavior
-94. Suitable across terrains
-95. Should support both currents
-96. Heat regulation
-97. Predictable behavior
-98. Sound Indicators
-99. Multiple user support
-100. Charge strategically
-101. Work independently(self-reliant)
+| 66.| In case of danger or at, it should be able to send an indication or message to the owner
+| 67.| It should be customizable catering to the specific needs of the user
+| 68.|Work within the motor capacity
+| 69.| Easily swappable parts
+| 70.| Inter robot communication
+| 71.| Assisting in human tasks and distribution among the robots
+| 72.| User Guide/Tutorial
+| 73.| Robots should be adaptive
+| 74.| Preprogrammed set of tasks for new users
+| 75.| Adaptive to various tasks
+| 76.| Cater to people with limited technical knowledge
+| 77.| Strategic placements of packages(When supposed to work with many boxes etc)
+| 78.| Should work under low light
+| 79.| It should have lights.
+| 80.| It should work both online and offline
+| 81.| Accurate and consistent operation
+| 82.| Greeting system to users around it
+| 83.| It should boost the productivity of the business
+| 84.| Speech recognition
+| 85.| Surveillance
+| 86.| Simple and efficient mechanism
+| 87.| Efficient mechanical operation
+| 88.| High reliability
+| 89.| Ease of manufacturing
+| 90.| Use of eco-friendly materials
+| 91.| Ease of recycling
+| 92.| Sensitive towards fragile materials
+| 93.| Should represent human behavior
+| 94.| Suitable across terrains
+| 95.| Should support both currents
+| 96.| Heat regulation
+| 97.| Predictable behavior
+| 98.| Sound Indicators
+| 99.| Multiple user support
+| 100.| Charge strategically
+| 101.| Work independently(self-reliant)
 
 # **Technical Requirements:**
 
