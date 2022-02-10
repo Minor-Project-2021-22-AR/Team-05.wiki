@@ -7,3 +7,7 @@
 |Prapti Kamate|01FE19BAR034|
 |Vishwachetan Mathapathi|01FE19BAR040|
 |Vinayak Torgal|01FE19BAR052|
+
+## Team Guide:
+### Arun Giriyarpur
+### Sachin Karadagi
