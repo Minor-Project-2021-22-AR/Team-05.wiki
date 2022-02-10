@@ -9,5 +9,5 @@
 |Vinayak Torgal|01FE19BAR052|
 
 ## Team Guide:
-### Arun Giriyarpur
-### Sachin Karadagi
+### Prof. Arun C Giriyarpur
+### Dr. Sachin Karadagi
